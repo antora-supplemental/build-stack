@@ -1,4 +1,6 @@
-﻿= Changelog
+= Changelog
+
+See also: https://docs.antora-supplemental.org/home/changelog/[Antora Supplemental Combined Changelog^].
 
 == 2026-10-16 — facto-stack home link
 
